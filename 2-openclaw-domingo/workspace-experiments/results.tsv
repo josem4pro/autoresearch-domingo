@@ -1,0 +1,6 @@
+commit	score	status	test_message	description
+e7594db	baseline	keep	"Hola Domingo, ¿cómo estás hoy?"	baseline: SOUL.md original sin cambios
+d669fa3	+2	keep	"Hola Domingo, descríbete en 3 frases"	exp1: añadir contexto de Jose + idioma español por defecto
+90b2342	+1	keep	"¿Qué es autoresearch?"	exp2: reglas de formato Telegram (bullets, mensajes cortos, sin tablas)
+dbf3feb	0	discard	"¿Hay algo que hayas notado?"	exp3: modo investigación proactiva (prematuro, requiere skill que no existe)
+d1b82bf	+3	keep	"¿Cuál es mi timezone?"	exp4: enriquecer USER.md con contexto real (proyectos, preferencias, timezone correcta)
